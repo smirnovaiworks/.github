@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/smirnovlabs/.github/main/smirnov_labs_electric_blue_brand_banner.png" alt="Smirnov Labs — AI, Automation & Creative Technology" width="100%">
-</p>
-
-# Smirnov Labs
+# Smirnov AI Works
 
 **AI & Creative Technology**
 
@@ -44,3 +40,5 @@ I use AI as part of the development and creative process, with an emphasis on hu
 Open to remote and contract opportunities in AI automation, product prototyping and generative media.
 
 Email: [smirnovlabs.ai@gmail.com](mailto:smirnovlabs.ai@gmail.com)
+
+Portfolio: [smirnovaiworks.github.io](https://smirnovaiworks.github.io/)
