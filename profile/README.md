@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/smirnovlabs/.github/main/smirnov_labs_electric_blue_brand_banner.png" alt="Smirnov Labs — AI, Automation & Creative Technology" width="100%">
+</p>
+
 # Smirnov Labs
 
 **AI & Creative Technology**
