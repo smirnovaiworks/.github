@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/smirnovaiworks/.github/main/saw-banner.png" alt="Smirnov AI Works — AI Automation, Product Prototyping and Creative Media" width="100%">
+</p>
+
 # Smirnov AI Works
 
 **AI & Creative Technology**
